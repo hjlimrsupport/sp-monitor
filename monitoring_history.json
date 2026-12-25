@@ -3249,5 +3249,17 @@
         "changed_count": 0,
         "new_details": [],
         "deleted_details": []
+    },
+    {
+        "timestamp": "2026-12-25T03:52:14.989882",
+        "date": "2026-12-25",
+        "total_count": 158,
+        "new_count": 0,
+        "deleted_count": 1,
+        "changed_count": 0,
+        "new_details": [],
+        "deleted_details": [
+            "https://www.splashtop.co.jp/hello-world/"
+        ]
     }
 ]
